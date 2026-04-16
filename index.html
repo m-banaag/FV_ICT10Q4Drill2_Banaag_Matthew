@@ -1,0 +1,17 @@
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+        <py-config>
+            packages = ['numpy', 'matplotlib']
+        </py-config>
+    </head>
+
+    <body>
+        <form>
+            <input type="button" py-click="samplenumpy" value="try me">
+        </form>
+        <div id="output" style="color: blue; font-size: xx large"></div>
+        <py-script src="main.py"></py-script>
+    </body>
+</html>
